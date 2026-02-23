@@ -1,0 +1,12 @@
+{
+  "name": "supabase-backend",
+  "version": "1.0.0",
+  "description": "Production Backend Generator",
+  "scripts": {
+    "dev": "supabase functions serve api --no-verify-jwt --env-file .env",
+    "deploy": "supabase functions deploy api --no-verify-jwt"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
